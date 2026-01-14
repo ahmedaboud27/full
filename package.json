@@ -1,0 +1,22 @@
+{
+  "name": "full-stack",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "back": "nodemon server.js",
+    "front": "cd client & npm start",
+    "start": "concurrently \"npm run back\" \"npm run front\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.3",
+    "nodemon": "^3.1.11"
+  }
+}
